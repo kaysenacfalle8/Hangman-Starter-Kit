@@ -1,0 +1,87 @@
+# Extra Challenges & Upgrades 
+
+Already finished the base Hangman template?  
+Level up your game with these optional challenges — from easy upgrades to advanced features.
+
+---
+
+## Beginner Challenges
+
+### ✓ Add more words  
+Expand the word list or load words from a text file.
+
+### ✓ Show guessed letters  
+Keep the player informed on what they've tried.
+
+### ✓ Input validation  
+Only allow single alphabetical characters.
+
+---
+
+## Intermediate Challenges
+
+### ✓ ASCII Hangman stages  
+Draw a new part of the gallows each wrong guess.
+
+### ✓ Difficulty levels  
+- Easy: 10 lives  
+- Medium: 6 lives  
+- Hard: 4 lives  
+
+### ✓ Word categories  
+Let players choose between:
+- Animals  
+- Foods  
+- Countries  
+- Sports  
+
+### ✓ Hints  
+Give 1 or 2 hints that reveal letters.
+
+### ✓ Limit guess attempts  
+Optional scoring: fewer mistakes = better score.
+
+---
+
+## 🔵 Advanced Challenges
+
+### ✓ Load words from the internet  
+Use a word API or fetch from a remote file.
+
+### ✓ Color text output  
+Use ANSI escape codes to color correct/incorrect guesses.
+
+### ✓ GUI Mode  
+Create a graphical Hangman in:
+- Tkinter  
+- PyGame  
+- PyQt  
+
+### ✓ Sounds  
+Play a sound on correct/wrong input.
+
+### ✓ Multiplayer  
+Player 1 enters the word; Player 2 guesses.
+
+### ✓ Scoring system  
+Track total points across multiple rounds.
+
+---
+
+## Expert Challenges (Flex Goals)
+
+### ✓ Save/Load game state  
+Store progress in a JSON file.
+
+### ✓ Word difficulty classifier  
+Sort words into difficulty levels automatically.
+
+### ✓ AI Hangman  
+Computer tries to guess the player’s word.
+
+---
+
+## Tip
+
+Pick a few challenges you vibe with — don’t try to do everything at once.  
+Level up your game one feature at a time.
